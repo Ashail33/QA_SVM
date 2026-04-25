@@ -1,0 +1,5 @@
+numpy>=1.21
+scipy>=1.7
+scikit-learn>=1.0
+dimod>=0.12
+dwave-neal>=0.6
